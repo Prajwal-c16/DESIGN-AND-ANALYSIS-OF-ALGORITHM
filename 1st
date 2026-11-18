@@ -1,0 +1,28 @@
+ANALYSIS AND DESIGN ALGORITHM
+
+1.Define Algorithm. Explain the characteristics and strategies of design algorithm.
+Definition
+An algorithm is a finite set of instructions that specifies a sequence of operations to be carried out in order to solve a specific problem or class of problems.
+It follows this structure: Input → Processing → Output
+Characteristics of an Algorithm
+1.	Clear and unambiguous: Each step must be clear and have only one meaning.
+2.	Well-defined inputs: The inputs must be clearly specified. An algorithm may take zero or more inputs.
+3.	Well-defined outputs: It must clearly define the output and produce at least one output.
+4.	Finiteness: It must terminate after a finite number of steps.
+5.	Feasible: It must be simple, generic and practical, so it can run with the available resources.
+6.	Language independent: It is just plain instructions and can be implemented in any programming language with the same result.
+Strategies to Design Algorithms
+Strategy	Idea	Example
+Brute Force	Try all possible solutions until the correct one is found. Simple but often inefficient.	Linear search, bubble sort
+Divide and Conquer	Split the problem into sub-problems, solve them recursively, and combine the results.	Merge sort, quicksort, binary search
+Greedy Method	Make the best choice at each step without reconsidering earlier decisions. Fast, but not always optimal.	Activity selection, fractional knapsack
+Dynamic Programming	Break the problem into overlapping sub-problems and store their solutions to avoid recomputation.	0/1 knapsack, Fibonacci, matrix chain multiplication
+Backtracking	Explore all possibilities and go back when a path does not lead to a valid solution.	N-Queens, Sudoku solver
+Branch and Bound	Similar to backtracking, but uses bounds to discard paths that cannot give an optimal solution.	Travelling Salesman Problem, job sequencing
+Transform and Conquer	Convert the problem into a different form that is easier to solve.	Sorting before searching, heaps for priority queues
+Randomized Algorithms	Use random choices to simplify or speed up the solution.	Randomized quicksort, Monte Carlo methods
+Decrease and Conquer	Reduce the problem size by a constant amount and solve recursively.	Insertion sort
+
+Two approaches to designing an algorithm:
+•	Top-down: Break a complex problem into smaller sub-problems and solve each one, often using recursion (for example, merge sort).
+•	Bottom-up: Start with the simplest sub-problems and build up to the overall solution (for example, dynamic programming).
