@@ -1,0 +1,134 @@
+1. Time Complexity
+
+Definition (Exam):
+
+Time Complexity is the amount of time an algorithm takes to complete its execution based on the size of the input.
+
+Simple Explanation:
+
+Time Complexity tells us how much time an algorithm takes to solve a problem when the input size increases.
+Example:
+
+```
+for i in range(5):    print(i)
+```
+
+Output:
+
+```
+0
+1
+2
+3
+4
+```
+
+Here:
+
+- The loop executes 5 times.
+- If the input size is 5, it executes 5 times.
+- If the input size is 100, it executes 100 times.
+
+Therefore, the time complexity is **O(n)**.
+
+Here, `n` represents the input size.
+
+Types of Time Complexity
+
+| Notation   | Meaning           | Example                    |
+| ---------- | ----------------- | -------------------------- |
+| O(1)       | Constant Time     | Accessing an array element |
+| O(n)       | Linear Time       | Linear Search              |
+| O(n²)      | Quadratic Time    | Nested loops               |
+| O(log n)   | Logarithmic Time  | Binary Search              |
+| O(n log n) | Linearithmic Time | Merge Sort                 |
+
+2. Space Complexity
+Definition (Exam):
+
+Space Complexity is the total amount of memory required by an algorithm to execute based on the size of the input.
+
+Simple Explanation:
+
+Space Complexity tells us how much memory (RAM) an algorithm needs while executing.
+Example:
+
+```
+a = 10b = 20c = a + bprint(c)
+```
+
+Here:
+
+- `a` stores 10.
+- `b` stores 20.
+- `c` stores the result.
+- The algorithm uses memory to store these variables.
+
+Therefore, the auxiliary space complexity is **O(1)** because the number of extra variables remains constant.
+
+Another Example
+
+```
+arr = [10, 20, 30, 40, 50]
+```
+
+Here:
+
+- The array stores 5 elements.
+- If the input size increases, the memory required also increases.
+
+Therefore, space complexity is **O(n)
+
+ 3. Difference Between Time Complexity and Space Complexity**
+
+| Time Complexity                        | Space Complexity                              |
+| -------------------------------------- | --------------------------------------------- |
+| Measures execution time growth.        | Measures memory usage growth.                 |
+| Focuses on how fast an algorithm runs. | Focuses on how much memory an algorithm uses. |
+| Depends on the number of operations.   | Depends on the memory required.               |
+| Example: O(n)                          | Example: O(n)                                 |
+
+4. Real-Life Example
+
+Imagine you are searching for a student's name in a list of 100 students.
+
+-Time Complexity:* How many steps do you take to find the student's name?
+- Space Complexity:* How much extra memory do you need to perform the search?
+
+Time Complexity = Execution Time
+
+Space Complexity = Memory Usage
+
+5. Test Your Understanding
+
+**ADA – Quick Quiz**
+
+0/3 answered
+
+**Q1. What does Time Complexity measure?**
+
+Memory usage
+
+Execution time growth
+
+Input size only
+
+
+
+**Q2. What does Space Complexity measure?**
+
+Memory usage
+
+Execution speed
+
+Number of outputs
+
+
+
+**Q3. What is the time complexity of a single loop running n times?**
+
+O(1)
+
+O(n)
+
+O(n²)
